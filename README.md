@@ -1,5 +1,7 @@
 # The minimum size of sets with no unique sums
 
+[Download the paper on Zenodo](https://zenodo.org/records/25440649) · **DOI** [10.5281/zenodo.25440649](https://doi.org/10.5281/zenodo.25440649)
+
 **Zecheng Li**<br>
 China University of Geosciences (Beijing)<br>
 [li_zecheng@email.cugb.edu.cn](mailto:li_zecheng@email.cugb.edu.cn)
