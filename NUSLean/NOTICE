@@ -1,0 +1,8 @@
+NUSLean is Xinjie He's Lean formalization of “A near-quadratic lower bound
+for sets with no unique sums”, distributed under the Apache License 2.0.
+Source: https://github.com/xinjiegit/ben_27_formalization/tree/f70352964007662e97a810c880abbfea1e2ea262/NUSLean
+
+The files CleanRectangle.lean, FinalDeterminant.lean and Main.lean include
+local changes for Lean and Mathlib v4.35.0. The adaptations use the ordered
+product inequality with nonnegativity, expand matrix multiplication before
+simplification, and apply the enumeration equivalence explicitly.
